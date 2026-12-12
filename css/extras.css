@@ -1,24 +1,10 @@
 /* Mohamed: ab hier */
 .main-container {
-  display: flex;
-  gap: 2rem;
-  align-items: flex-start;
-  padding: 1rem;
   max-width: 100%;
   overflow-x: hidden;
 }
 
-.sidebar {
-  width: 220px;
-  background-color: var(--card-bg);
-  color: var(--text-color);
-  padding: 1rem;
-  border-radius: 10px;
-  flex-shrink: 0;
-}
-
 .sidebar-toggle {
-  display: none;
   border: 1px solid #555;
   border-radius: 6px;
   background-color: var(--card-bg);
@@ -27,59 +13,6 @@
   padding: 6px 8px;
   margin-bottom: 0;
   cursor: pointer;
-}
-
-.sidebar-toggle {
-  display: none;
-  border: 1px solid #555;
-  border-radius: 6px;
-  background-color: var(--card-bg);
-  color: var(--text-color);
-  font-size: 14px;
-  padding: 6px 8px;
-  margin-bottom: 0;
-  cursor: pointer;
-}
-
-
-.sidebar-toggle {
-  display: none;
-  border: 1px solid #555;
-  border-radius: 6px;
-  background-color: var(--card-bg);
-  color: var(--text-color);
-  font-size: 14px;
-  padding: 6px 8px;
-  margin-bottom: 0;
-  cursor: pointer;
-}
-
-.sidebar-toggle {
-  display: none;
-  border: 1px solid #555;
-  border-radius: 6px;
-  background-color: var(--card-bg);
-  color: var(--text-color);
-  font-size: 14px;
-  padding: 6px 8px;
-  margin-bottom: 0;
-  cursor: pointer;
-}
-
-.sidebar-toggle {
-  display: none;
-  border: 1px solid #555;
-  border-radius: 6px;
-  background-color: var(--card-bg);
-  color: var(--text-color);
-  font-size: 14px;
-  padding: 6px 8px;
-  margin-bottom: 0;
-  cursor: pointer;
-}
-
-.sidebar-toggle {
-  display: none;
 }
 
 .sidebar-toggle {
@@ -87,26 +20,8 @@
 }
 
 .main-content {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem; /* mehr vertikaler Abstand zwischen Elementen */
-  padding: 2rem 2rem 3rem; /* großzügigerer Innenabstand (oben, seitlich, unten) */
-  border-radius: 12px; /* für Kartenstil – optional */
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* subtile Tiefe */
   min-height: 100vh; /* sorgt für volle Höhe bei leerem Inhalt */
   box-sizing: border-box; /* Padding zählt zur Gesamtbreite */
-}
-
-/* Oberer Buttonbereich */
-.filter-tools {
-  display: flex;
-  flex-direction: row;
-  gap: 0.5rem;
-  margin-bottom: 1rem;
-  justify-content: flex-start;
-  align-items: center;
-  width: 100%;
 }
 
 .filterbar {
@@ -126,32 +41,20 @@
   max-width: 100%;
 }
 
-
-
-
 .filterbar.hidden {
   display: none;
 }
 
 /* Container für die Steuerelemente */
 .filter-controls {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  justify-content: flex-start;
-  align-items: center;
   width: 100%;
   max-width: 100%;
 }
-
-
-
 
 .filterbar select,
 .filterbar input[type="range"],
 .filter-tools button {
   display: inline-block;
-  width: auto;
   border: 1px solid #555;
   border-radius: 6px;
   background-color: var(--card-bg);
@@ -163,12 +66,6 @@
   width: auto; /* passt sich dem Inhalt an */
   min-width: fit-content;
   max-width: 100%; /* verhindert Überlauf */
-}
-
-/* Einheitliche Breite für alle Filterelemente */
-.filterbar select,
-.filterbar input[type="range"] {
-  width: 140px;
 }
 
 /* Einheitliche Breite für alle Filterelemente */
@@ -200,23 +97,6 @@
   color: #000;
 }
 
-.range-filter {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-  border: 1px solid #555;
-  border-radius: 6px;
-  background-color: var(--card-bg);
-  color: var(--text-color);
-  padding: 2px 6px;
-}
-
-.range-filter.active {
-  border-color: var(--accent-color);
-  background-color: var(--accent-color);
-  color: #000;
-}
-
 /* Filterelemente innerhalb der Leiste */
 .filter-controls {
   display: flex;
@@ -228,17 +108,8 @@
   overflow-x: visible;
 }
 
-
-
 .filter-controls.hidden {
   display: none;
-}
-
-.price-label {
-  margin-left: 0.25rem;
-  min-width: 70px;
-  display: inline-block;
-  text-align: left;
 }
 
 .range-filter {
@@ -267,13 +138,6 @@
   justify-content: flex-start;
   align-items: center;
   width: 100%;
-}
-
-.price-label {
-  margin-left: 0.25rem;
-  min-width: 70px;
-  display: inline-block;
-  text-align: left;
 }
 
 .range-filter {
@@ -366,13 +230,6 @@
   text-align: left;
 }
 
-.price-label {
-  margin-left: 0.25rem;
-  min-width: 80px;
-  display: inline-block;
-  text-align: left;
-}
-
 .layout-toggle {
   min-width: 140px;
   cursor: pointer;
@@ -403,17 +260,6 @@
   align-items: flex-start; /* linksbündig */
 }
 
-.einzelprodukt-grid .image-wrapper {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.einzelprodukt-grid .image-wrapper img {
-  max-width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
 .einzelprodukt-grid .produkt-info {
   text-align: left;
   display: flex;
@@ -421,20 +267,8 @@
   align-items: center;
 }
 
-.einzelprodukt-grid .produkt-info h3 {
-  margin: 0 0 0.25rem;
-}
-
-.einzelprodukt-grid .produkt-info p {
-  margin: 0;
-}
-
 .einzelprodukt-grid .button-row {
   padding-top: 10px;
-  display: flex;
-  justify-content: flex-start; /* linksbündig */
-  gap: 10px;
-  width: 100%;
 }
 
 /* Kartenansicht für Produkte im Grid */
@@ -472,12 +306,6 @@
 }
 
 .sidebar {
-  width: 220px;
-  background-color: var(--card-bg);
-  color: var(--text-color);
-  padding: 1rem;
-  border-radius: 10px;
-  flex-shrink: 0;
   position: sticky;
   top: 1rem; /* Abstand von oben */
   align-self: flex-start; /* Wichtiger Fix bei flex layouts */
@@ -523,23 +351,6 @@
   font-size: 0.8rem;
 }
 
-.pagination {
-  display: flex;
-  justify-content: center;
-  margin-top: 2rem;
-  gap: 0.5rem;
-}
-
-.pagination button {
-  padding: 0.4rem 0.8rem;
-  background-color: var(--card-bg);
-  color: var(--text-color);
-  border: 1px solid #555;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: background-color 0.2s;
-}
-
 .pagination button:hover {
   background-color: var(--accent-color);
   color: #000;
@@ -551,50 +362,14 @@
 }
 
 #scrollTopBtn {
-  position: fixed;
-  bottom: 30px;
-  right: 30px;
-  z-index: 1001;
-  background-color: var(--accent-color);
-  color: black;
-  border: none;
   padding: 12px 16px;
-  border-radius: 50%;
-  font-size: 18px;
-  cursor: pointer;
-  display: none;
-  box-shadow: 0 4px 8px rgb(0 0 0 / 30%);
-  transition: opacity 0.3s, transform 0.3s;
-}
-
-#scrollTopBtn:hover {
-  transform: scale(1.1);
-  background-color: #e6c200;
-}
-
-.zoom-modal {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  background: rgb(0 0 0 / 96%);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 9999;
-  overflow: auto;
 }
 
 .zoom-modal-content {
-  position: relative;
-  max-width: 90vw;
-  max-height: 90vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 20px;
   overflow: visible;
 }
 
@@ -629,26 +404,6 @@
 .zoom-controls button:hover {
   background: #e6c200;
   transform: translateY(-2px);
-}
-
-.zoom-close {
-  position: absolute;
-  top: 10px;
-  right: 15px;
-  font-size: 32px;
-  color: #fff;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  z-index: 2;
-}
-
-.hidden {
-  display: none;
-}
-
-.zoom-modal-content {
-  animation: fadeIn 0.3s ease;
 }
 
 .zoom-modal {
@@ -726,7 +481,6 @@ body.light-mode .zoom-close {
   padding: 0; /* ❌ kein innerer Rand */
   box-shadow: none; /* ❌ kein Schatten (oder dezent, falls gewünscht) */
   line-height: 1;
-  height: auto;
   font-size: 24px; /* ggf. 32px je nach Button */
   width: 32px;
   height: 32px;
@@ -879,13 +633,6 @@ body.light-mode .zoom-close {
   background-color: #e6c200;
 }
 
-/* 🧨 Animation für Entfernen */
-.fade-out {
-  opacity: 0;
-  transform: scale(0.95);
-  transition: opacity 0.3s ease, transform 0.3s ease;
-}
-
 /* === 🧾 Warenkorb Layout Grid (Modern) === */
 .cart-wrapper {
   display: grid;
@@ -929,8 +676,6 @@ body.light-mode .zoom-close {
   -webkit-overflow-scrolling: touch;
 }
 
-
-
 .cart-table thead {
   background-color: var(--card-bg); /* ✅ dynamisch */
   color: var(--text-color);
@@ -944,7 +689,6 @@ body.light-mode .zoom-close {
   font-size: 16px;
   color: var(--text-color); /* adapt text to theme */
 }
-
 
 .cart-table td:first-child {
   text-align: center;
@@ -983,19 +727,6 @@ body.light-mode .zoom-close {
 
 .qty-btn:hover {
   background: #555;
-}
-
-/* Entfernen-Button */
-.remove-btn {
-  background-color: transparent;
-  color: #ff4b5c;
-  font-size: 20px;
-  border: none;
-  cursor: pointer;
-}
-
-.remove-btn:hover {
-  color: red;
 }
 
 /* ============================== */
@@ -1123,7 +854,6 @@ body.light-mode .zoom-close {
     width: 100%;
   }
 }
-
 
 .btn-zurueck-startseite {
   background-color: var(--accent-color);
@@ -1364,7 +1094,6 @@ body.light-mode .zoom-close {
   --popup-button-text: #222;
   --popup-button-hover: #eee;
   --popup-button-active: #d1d1d1;
-  --accent-color: #ffd700;
   --text-muted: #888;
   --toast-bg: linear-gradient(to right, #f8e081, #f7ca00);
   --toast-text: #000;
@@ -1391,94 +1120,6 @@ body.light-mode .zoom-close {
   --toast-shadow: 0 8px 24px rgb(0 0 0 / 50%);
   --toast-blur: 8px;
   --overlay-bg: rgb(0 0 0 / 80%);
-}
-
-/* === Buttons für Popups === */
-.popup-buttons {
-  /* Ensure the action buttons inside popups appear next to each other */
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 12px;
-  margin-top: 20px;
-}
-
-.popup-buttons button,
-.popup-buttons a {
-  background: var(--popup-button-bg);
-  color: var(--popup-button-text);
-  padding: 8px 16px;
-  font-size: 0.9rem;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  line-height: 1;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  vertical-align: middle;
-  height: 36px; /* gleiche Knopfhöhe für saubere Ausrichtung */
-  margin: 0; /* Standard-Margen entfernen */
-  box-sizing: border-box;
-  box-shadow: 0 2px 6px rgb(0 0 0 / 15%);
-  transition: background-color 0.3s ease, transform 0.2s ease,
-    box-shadow 0.3s ease;
-}
-
-.popup-buttons button:hover,
-.popup-buttons a:hover {
-  background: var(--popup-button-hover);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgb(0 0 0 / 20%);
-}
-
-.popup-buttons button:active,
-.popup-buttons a:active {
-  background-color: var(--popup-button-active);
-  transform: translateY(2px);
-}
-
-.popup-buttons .btn-popup {
-  background-color: var(--accent-color);
-  color: #000;
-  font-weight: 600;
-  box-shadow: 0 2px 8px rgb(0 0 0 / 25%);
-}
-
-.popup-buttons .btn-popup:hover {
-  opacity: 0.9;
-  box-shadow: 0 4px 14px rgb(0 0 0 / 30%);
-}
-
-/* === Darkmode Styles für Popup-Buttons === */
-[data-theme="dark"] .popup-buttons button,
-[data-theme="dark"] .popup-buttons a {
-  background-color: var(--accent-color);
-  color: #000;
-}
-
-[data-theme="dark"] .popup-buttons button:hover,
-[data-theme="dark"] .popup-buttons a:hover {
-  background-color: #b08b00;
-}
-
-/* === Fehler und Erfolgshinweise === */
-.error-popup,
-.success-popup {
-  background-color: rgb(255 0 0 / 10%); /* Leichte Rottönung */
-  color: #fff;
-  padding: 12px;
-  border-radius: 8px;
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  margin-top: 10px;
-}
-
-.success-popup {
-  background-color: rgb(0 128 0 / 10%); /* Leichte Grüntönung */
 }
 
 .error-popup span,
@@ -1530,13 +1171,6 @@ body.light-mode .zoom-close {
   display: block;
 }
 
-.konto-popup a {
-  display: block;
-  margin: 0.5em 0;
-  text-decoration: none;
-  color: #222;
-}
-
 .konto-popup .btn-primary {
   display: block;
   background-color: green;
@@ -1575,17 +1209,6 @@ body:not(.light-mode) .success {
 body:not(.light-mode) .error {
   background-color: #712b31;
   color: #f8d7da;
-}
-
-.welcome {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  background: linear-gradient(135deg, #004d40, #00695c);
-  color: #fff;
-  padding: 120px 20px;
 }
 
 .welcome {

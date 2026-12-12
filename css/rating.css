@@ -3,7 +3,6 @@
   flex-direction: row-reverse;
   border: 0;
   padding: 0;
-  margin-bottom: 8px;
 }
 
 .sr-only {
@@ -93,7 +92,6 @@
   transform: translateY(-2px);
   box-shadow: 0 2px 6px rgb(0 0 0 / 10%);
 }
-
 
 .review-actions {
   display: flex;
@@ -484,7 +482,6 @@ body.modal-open {
 
 /* fancy enhancements */
 
-
 .review img {
   max-width: 150px;
   display: block;
@@ -528,7 +525,6 @@ body.modal-open {
 
   margin: 8px 0;
 }
-
 
 @keyframes popIn {
   from {

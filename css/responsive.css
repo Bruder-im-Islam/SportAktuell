@@ -228,7 +228,6 @@
     margin-top: 40px;
   } /* Hide trophy in header logo on smaller screens */
   .logo .trophy-icon {
-    display: flex;
     display: none;
   }
 }
@@ -262,10 +261,6 @@
 
   .filterbar {
     flex-direction: column;
-  }
-
-  .filter-controls {
-    flex-wrap: wrap;
   }
 
   .filterbar select,
