@@ -163,7 +163,7 @@ include __DIR__ . '/../layout/header.php';
                 </a>
 
                 <!-- In den Warenkorb -->
-                <button class="btn-add-to-cart"
+                <button class="btn-add-to-cart" aria-label="In den Warenkorb"
                         data-iid="<?= (int)$produkt['iid'] ?>"
                         data-name="<?= htmlspecialchars($produkt['name']) ?>"
                         data-price="<?= $salePrice ?>"
@@ -173,7 +173,7 @@ include __DIR__ . '/../layout/header.php';
                 </button>
 
                 <!-- Zur Merkliste -->
-                <button class="btn-add-to-watch"
+                <button class="btn-add-to-watch" aria-label="Merken"
                         data-iid="<?= (int)$produkt['iid'] ?>"
                         data-name="<?= htmlspecialchars($produkt['name']) ?>"
                         data-price="<?= $salePrice ?>"

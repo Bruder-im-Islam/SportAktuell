@@ -19,14 +19,12 @@
   const initToggle = () => {
     const toggleButton = document.getElementById("theme-toggle");
     if (!toggleButton) return;
-    toggleButton.textContent = savedTheme === "light" ? "🌙" : "☀️";
     toggleButton.addEventListener("click", () => {
       const newTheme = document.body.classList.contains("light-mode")
         ? "dark"
         : "light";
       applyTheme(newTheme);
       localStorage.setItem("theme", newTheme);
-      toggleButton.textContent = newTheme === "light" ? "🌙" : "☀️";
     });
   };
 

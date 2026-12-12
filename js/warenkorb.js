@@ -109,7 +109,7 @@ function toggleCart(iid, btn = null, size = "M", qty = 1) {
     .then((res) => res.json())
     .then((data) => {
       if (data.status === "ok" || data.in_cart) {
-        zeigeToast("🛒 Zum Warenkorb hinzugefügt", "#28a745");
+        zeigeToast("Zum Warenkorb hinzugefügt", "#28a745");
         if (btn) zeigeButtonBestaetigung(btn);
         if (btn) {
           const name = btn.dataset.name;
@@ -148,11 +148,11 @@ function toggleCart(iid, btn = null, size = "M", qty = 1) {
         updateCartCount((cnt) => zeigeCartBestaetigung(cnt));
         loadList();
       } else {
-        zeigeToast("⚠️ Fehler: " + (data.error || "Unbekannt"), "#cc0000");
+        zeigeToast("Fehler: " + (data.error || "Unbekannt"), "#cc0000");
       }
     })
     .catch((err) => {
-      zeigeToast("⚠️ Serverfehler beim Hinzufügen", "#cc0000");
+      zeigeToast("Serverfehler beim Hinzufügen", "#cc0000");
       console.error(err);
     });
 }
@@ -164,7 +164,7 @@ function updateCartCount(callback) {
     .then((res) => res.json())
     .then((data) => {
       const el = document.getElementById("cart-button");
-      if (el) el.innerHTML = `&#128722; (${data.count || 0})`;
+      if (el) el.innerHTML = `<span class="count">${data.count || 0}</span>`;
 
       if (typeof callback === "function") {
         callback(data.count || 0);
@@ -178,8 +178,8 @@ function zeigeCartBestaetigung(count) {
   const el = document.getElementById("cart-button");
   if (!el) return;
 
-  const original = `&#128722; (${count})`;
-  el.innerHTML = "✅";
+  const original = `<span class="count">${count}</span>`;
+  el.innerHTML = `<span class="count">✓</span>`;
 
   clearTimeout(el._resetTimer);
   el._resetTimer = setTimeout(() => {
@@ -191,10 +191,12 @@ function zeigeCartBestaetigung(count) {
 function zeigeButtonBestaetigung(btn) {
   if (!btn) return;
   const original = btn.textContent;
-  btn.textContent = "✅";
+  btn.textContent = "Hinzugefügt";
+  btn.classList.add("is-done");
   clearTimeout(btn._resetTimer);
   btn._resetTimer = setTimeout(() => {
     btn.textContent = original;
+    btn.classList.remove("is-done");
   }, 2000);
 }
 // ✅ Ruft die Warenkorb-Daten ab und baut die Tabelle im Warenkorb auf

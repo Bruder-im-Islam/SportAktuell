@@ -1,5 +1,12 @@
 //Hussein
 
+// Setzt den Merkliste-Zustand eines Herz-Buttons (Text bleibt für Screenreader, Icon kommt per CSS)
+function setWatchIcon(btn, isIn) {
+  btn.textContent = isIn ? "❤️" : "🤍";
+  btn.classList.toggle("is-active", Boolean(isIn));
+  btn.setAttribute("aria-pressed", isIn ? "true" : "false");
+}
+
 // Script zur Verwaltung der Merkliste. Lädt Inhalte nach dem Seitenaufbau
 // und reagiert auf Klicks auf "Zur Merkliste" Buttons.
 document.addEventListener("DOMContentLoaded", () => {
@@ -39,7 +46,7 @@ function toggleWatchlist(iid, btn = null, info = {}) {
     .then((res) => res.json())
     .then((data) => {
       if (data.status === "ok") {
-        if (btn) btn.textContent = data.in_watchlist ? "❤️" : "🤍";
+        if (btn) setWatchIcon(btn, data.in_watchlist);
         loadWatchlist();
 
         const name = btn?.dataset.name || info.name || "Produkt";
@@ -47,7 +54,7 @@ function toggleWatchlist(iid, btn = null, info = {}) {
         const price = parseFloat(btn?.dataset.price || info.price) || 0;
 
         if (data.in_watchlist) {
-          if (btn) btn.textContent = "❤️";
+          if (btn) setWatchIcon(btn, true);
           if (btn instanceof Element) {
             flyToTarget(btn, "#watchlist-button", "❤️");
           }
@@ -89,22 +96,22 @@ function toggleWatchlist(iid, btn = null, info = {}) {
           setTimeout(() => {
             updateWatchlistCount(); // aktualisiert danach den Zähler
           }, 2000);
-          zeigeToast("❤️ Produkt wurde zur Merkliste hinzugefügt", "#28a745");
+          zeigeToast("Produkt wurde zur Merkliste hinzugefügt", "#28a745");
         } else {
-          if (btn) btn.textContent = "🤍";
+          if (btn) setWatchIcon(btn, false);
           if (btn instanceof Element) {
             flyToTarget(btn, "#watchlist-button", "🤍");
           }
           zeigeWatchRemovePreview({ name, image, productId: iid, price });
           updateWatchlistCount(); // sofort aktualisieren bei Entfernen
-          zeigeToast("💔 Produkt wurde aus der Merkliste entfernt", "#cc0000");
+          zeigeToast("Produkt wurde aus der Merkliste entfernt", "#cc0000");
         }
       } else {
         zeigeToast("Fehler bei der Merkliste", "#cc0000");
       }
     })
     .catch((err) => {
-      zeigeToast("⚠️ Serverfehler beim Hinzufügen", "#cc0000");
+      zeigeToast("Serverfehler beim Hinzufügen", "#cc0000");
       console.error(err);
     });
 }
@@ -123,7 +130,7 @@ function toggleWatchlistBulk(ids = []) {
         updateWatchlistCount();
         updateWatchButtons();
         loadWatchlist();
-        zeigeToast("🔁 Merkliste aktualisiert", "#28a745");
+        zeigeToast("Merkliste aktualisiert", "#28a745");
       } else {
         zeigeToast("Fehler bei der Merkliste", "#cc0000");
       }
@@ -144,7 +151,7 @@ function updateWatchButtons() {
         }
         if (!isNaN(iid)) {
           const isIn = items.some((it) => it.product_id == iid);
-          btn.textContent = isIn ? "❤️" : "🤍";
+          setWatchIcon(btn, isIn);
         }
       });
     });
@@ -156,7 +163,7 @@ function updateWatchlistCount() {
     .then((res) => res.json())
     .then((data) => {
       const el = document.getElementById("watchlist-button");
-      if (el) el.innerHTML = `&#10084; (${data.count || 0})`;
+      if (el) el.innerHTML = `<span class="count">${data.count || 0}</span>`;
     });
 }
 
@@ -254,7 +261,7 @@ function zeigeWatchButtonBestaetigung() {
   const original = watchBtn.dataset.originalText || watchBtn.innerHTML;
   watchBtn.dataset.originalText = original;
 
-  watchBtn.innerHTML = "❤️";
+  watchBtn.innerHTML = `<span class="count">+1</span>`;
 
   clearTimeout(watchBtn._resetTimer);
   watchBtn._resetTimer = setTimeout(() => {

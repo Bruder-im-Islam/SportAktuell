@@ -26,7 +26,7 @@ $cartCount = $uid ? countCartItems($uid) : 0;
     <!-- Stylesheets: jede Datei genau einmal; spätere Dateien überschreiben frühere -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/extras.css">
     <link rel="stylesheet" href="css/rating.css">
     <link rel="stylesheet" href="css/static-pages.css">
@@ -45,33 +45,34 @@ $cartCount = $uid ? countCartItems($uid) : 0;
     <link rel="stylesheet" href="css/typography.css">
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/polish.css">
+    <link rel="stylesheet" href="css/theme-sport.css">
 </head>
 
 <body>
 <header>
     <!-- Burger-Menü für Mobilansicht -->
-    <button id="burger-menu" class="burger-menu" aria-label="Menü">&#9776;</button>
+    <button id="burger-menu" class="burger-menu" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
 
     <!-- Header-Bar mit Logo, Suche, Aktionsbuttons -->
     <div class="header-bar">
-        <a href="index.php" class="logo" title="zur Startseite"><span class="trophy-icon">🏆</span> SportX</a>
+        <a href="index.php" class="logo" title="zur Startseite"><span class="logo-mark" aria-hidden="true"></span>Sport<span class="logo-x">X</span></a>
 
         <!-- Produktsuche mit Autovervollständigung -->
         <div class="search-wrapper">
             <input type="text" id="autocomplete-shadow" readonly tabindex="-1" />
-            <input type="text" id="produktsuche" placeholder="🔍 Suche nach Produkten..." autocomplete="off" />
+            <input type="text" id="produktsuche" placeholder="Trikots, Schuhe, Bälle …" aria-label="Produkte suchen" autocomplete="off" />
             <ul id="such-vorschlaege" class="autocomplete-liste"></ul>
         </div>
 
         <!-- Icons für Merkliste, Konto, Warenkorb, Darkmode -->
         <div class="action-buttons">
-            <a href="index.php?page=watchlist&action=view" title="Favoriten">
-                <button type="button" id="watchlist-button">❤ (<?= $watchlistCount ?>)</button>
+            <a href="index.php?page=watchlist&action=view" title="Merkliste">
+                <button type="button" id="watchlist-button" class="icon-btn" aria-label="Merkliste"><span class="count"><?= $watchlistCount ?></span></button>
             </a>
 
             <!-- Kontomenü mit Dropdown -->
             <div class="dropdown-konto">
-                <button type="button" aria-haspopup="true" aria-expanded="false">👤</button>
+                <button type="button" id="account-button" class="icon-btn" aria-haspopup="true" aria-expanded="false" aria-label="Konto"></button>
                 <div class="konto-popup">
                     <?php if (empty($_SESSION['user_id'])): ?>
                         <a href="index.php?page=auth&action=login" class="btn-primary">Anmelden</a>
@@ -93,9 +94,9 @@ $cartCount = $uid ? countCartItems($uid) : 0;
             </div>
 
             <a href="index.php?page=cart&action=view" title="Warenkorb">
-                <button type="button" id="cart-button">🛒 (<?= $cartCount ?>)</button>
+                <button type="button" id="cart-button" class="icon-btn" aria-label="Warenkorb"><span class="count"><?= $cartCount ?></span></button>
             </a>
-            <button id="theme-toggle" title="Design wechseln">🌝</button>
+            <button id="theme-toggle" class="icon-btn" title="Hell/Dunkel wechseln" aria-label="Hell/Dunkel wechseln"></button>
         </div>
     </div>
 
@@ -149,6 +150,6 @@ $cartCount = $uid ? countCartItems($uid) : 0;
 
     <!-- Hinweis auf Gutscheinaktion -->
     <div class="gutschein-banner">
-        <p>💸 Jetzt 20% Rabatt mit Code <strong>"SP_20"</strong> sichern - nur für kurze Zeit!</p>
+        <p><span>Code <strong>SP_20</strong>: 20 % Rabatt</span><span>Nur für kurze Zeit</span><span>Lieferung in 2–4 Werktagen</span><span>14 Tage Rückgaberecht</span><span>Code <strong>SP_20</strong>: 20 % Rabatt</span><span>Nur für kurze Zeit</span><span>Lieferung in 2–4 Werktagen</span><span>14 Tage Rückgaberecht</span></p>
     </div>
 </header>

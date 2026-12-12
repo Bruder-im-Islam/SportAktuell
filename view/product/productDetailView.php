@@ -147,7 +147,7 @@ include __DIR__ . '/../layout/header.php';
 
         <div class="button-reihe" data-iid="<?= (int)$product['id'] ?>">
 
-          <!-- 🛒 In den Warenkorb -->
+          <!-- In den Warenkorb -->
           <button
             class="btn-add-to-cart"
             data-iid="<?= $iid ?>"
@@ -155,12 +155,12 @@ include __DIR__ . '/../layout/header.php';
             data-price="<?= $salePrice ?>"
             data-discount="<?= $discount ?>"
             data-image="<?= htmlspecialchars($imageMain) ?>">
-            🛒 In den Warenkorb
+            In den Warenkorb
           </button>
 
           <!-- ❤️ Zur Merkliste -->
             <button
-              class="btn-add-to-watch"
+              class="btn-add-to-watch" aria-label="Merken"
               data-iid="<?= $iid ?>"
               data-name="<?= htmlspecialchars($name) ?>"
               data-price="<?= $salePrice ?>"
@@ -250,8 +250,8 @@ include __DIR__ . '/../layout/header.php';
               <a href="index.php?page=product&action=detail&id=<?= (int)$sp['id'] ?>">
                 <button>Details</button>
               </a>
-              <button class="btn-add-to-cart" data-iid="<?= (int)$sp['id'] ?>" data-name="<?= htmlspecialchars($sp['name'] ?? '') ?>" data-price="<?= $salePrice ?>" data-discount="<?= $discount ?>" data-image="<?= htmlspecialchars($sp['image_main'] ?? '') ?>">🛒</button>
-              <button class="btn-add-to-watch" data-iid="<?= (int)$sp['id'] ?>" data-name="<?= htmlspecialchars($sp['name'] ?? '') ?>" data-price="<?= $salePrice ?>" data-discount="<?= $discount ?>" data-image="<?= htmlspecialchars($sp['image_main'] ?? '') ?>">🤍</button>
+              <button class="btn-add-to-cart" aria-label="In den Warenkorb" data-iid="<?= (int)$sp['id'] ?>" data-name="<?= htmlspecialchars($sp['name'] ?? '') ?>" data-price="<?= $salePrice ?>" data-discount="<?= $discount ?>" data-image="<?= htmlspecialchars($sp['image_main'] ?? '') ?>">🛒</button>
+              <button class="btn-add-to-watch" aria-label="Merken" data-iid="<?= (int)$sp['id'] ?>" data-name="<?= htmlspecialchars($sp['name'] ?? '') ?>" data-price="<?= $salePrice ?>" data-discount="<?= $discount ?>" data-image="<?= htmlspecialchars($sp['image_main'] ?? '') ?>">🤍</button>
             </div>
           </li>
         <?php endforeach; ?>

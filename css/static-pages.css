@@ -5,7 +5,7 @@
   max-width: 800px;                         /* Breite begrenzen */
   margin: 60px auto;                        /* zentrierte Positionierung */
   padding: 20px;
-  font-family: 'Montserrat', sans-serif;   /* einheitliche Schrift */
+  font-family: var(--sx-body, sans-serif);   /* einheitliche Schrift */
   color: var(--text-color);                /* Farbvariable */
 }
 
@@ -53,7 +53,7 @@
   max-width: 800px;                    /* Begrenzte Breite für bessere Lesbarkeit */
   margin: 60px auto;                   /* Zentriert auf der Seite */
   padding: 20px;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--sx-body, sans-serif);
   color: var(--text-color);           /* Verwendung von CSS-Variablen */
 }
 
@@ -85,7 +85,7 @@
   max-width: 800px;                       /* maximale Breite */
   margin: 60px auto;                      /* zentrierte Position */
   padding: 20px;
-  font-family: 'Montserrat', sans-serif; /* einheitliche Schriftart */
+  font-family: var(--sx-body, sans-serif); /* einheitliche Schriftart */
   color: var(--text-color);              /* dynamische Textfarbe */
 }
 
@@ -117,7 +117,7 @@
         max-width: 800px;
         margin: 60px auto;
         padding: 20px;
-        font-family: 'Montserrat', sans-serif;
+        font-family: var(--sx-body, sans-serif);
         color: var(--text-color);
     }
 
@@ -173,7 +173,7 @@
   max-width: 800px;                      /* maximale Breite */
   margin: 60px auto;                     /* zentriert mit Abstand */
   padding: 20px;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--sx-body, sans-serif);
   color: var(--text-color);              /* dynamisch per CSS-Variable */
 }
 
@@ -208,7 +208,7 @@
   max-width: 600px;
   margin: 60px auto;
   padding: 20px;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--sx-body, sans-serif);
   color: var(--text-color);
   background-color: var(--card-bg);
   border-radius: 12px;
@@ -280,7 +280,7 @@
   max-width: 800px;                  /* Maximale Breite */
   margin: 60px auto;                 /* Zentrierung mit Abstand */
   padding: 20px;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--sx-body, sans-serif);
   color: var(--text-color);         /* Textfarbe aus CSS-Variable */
 }
 
@@ -313,7 +313,7 @@
   max-width: 800px;
   margin: 60px auto;
   padding: 20px;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--sx-body, sans-serif);
   color: var(--text-color); /* verwendet CSS-Variable */
 }
 
