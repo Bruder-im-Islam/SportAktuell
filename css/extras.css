@@ -1213,7 +1213,7 @@ body:not(.light-mode) .error {
 
 .welcome {
   position: relative;
-  background: url("img/hintergrund.png") center center no-repeat;
+  background: url("../img/hintergrund-hero.jpg") center center no-repeat;
   background-size: cover;
   color: #fff;
   text-align: center;

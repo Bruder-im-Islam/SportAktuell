@@ -4,7 +4,7 @@ include 'view/layout/header.php';
 ?>
 
 <!-- Startseite: Willkommensbereich mit Hintergrundbild -->
-<section class="welcome" style="background-image: url('img/hintergrund.png');">
+<section class="welcome" style="background-image: url('img/hintergrund-hero.jpg');">
     <!-- Overlay für dunklere Darstellung des Hintergrunds -->
     <div class="welcome-overlay"></div>
 

@@ -1,0 +1,49 @@
+/* Feinschliff: gezielte optische Korrekturen. Wird als letzte Datei geladen. */
+
+/* Gutschein-Banner: volle Breite, bündig an der Header-Unterkante, kompakter */
+header .gutschein-banner {
+  margin: 0 -20px -20px;
+  padding: 8px 0;
+}
+
+.gutschein-banner p {
+  margin: 0;
+}
+
+@media (width <= 360px) {
+  header .gutschein-banner {
+    margin: 0 -10px -10px;
+  }
+}
+
+/* Laufschrift für Nutzer mit "Bewegung reduzieren" anhalten */
+@media (prefers-reduced-motion: reduce) {
+  .gutschein-banner p {
+    animation: none;
+    padding-left: 0;
+  }
+}
+
+/* Produktdetail: Menge und Rabatt-PIN wie die Größenauswahl gestalten */
+.button-rows input[type="text"],
+.detail-grid input[type="number"] {
+  height: 40px;
+  width: 180px;
+  max-width: 100%;
+  padding: 6px 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* Sichtbarer Tastatur-Fokus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}

@@ -44,6 +44,7 @@ $cartCount = $uid ? countCartItems($uid) : 0;
     <link rel="stylesheet" href="css/themes.css">
     <link rel="stylesheet" href="css/typography.css">
     <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/polish.css">
 </head>
 
 <body>
