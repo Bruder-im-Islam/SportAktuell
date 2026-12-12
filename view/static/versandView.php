@@ -54,44 +54,6 @@ include 'view/layout/header.php';
   </div>
 </section>
 
-<!-- Eingebettetes CSS für diese Seite -->
-<style>
-/* Max. Breite, zentrierter Bereich mit Padding */
-.versand-page {
-  max-width: 800px;
-  margin: 60px auto;
-  padding: 20px;
-  font-family: 'Montserrat', sans-serif;
-  color: var(--text-color); /* verwendet CSS-Variable */
-}
-
-/* Gestaltung der Hauptüberschrift */
-.versand-container h1 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-  color: var(--accent-color); /* verwendet CSS-Variable */
-}
-
-/* Gestaltung der Zwischenüberschriften */
-.versand-container h2 {
-  font-size: 1.3rem;
-  margin-top: 30px;
-  margin-bottom: 10px;
-}
-
-/* Fließtext und Listentext */
-.versand-container p,
-.versand-container ul {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: var(--text-color);
-}
-
-/* Einzug für Aufzählungen */
-.versand-container ul {
-  padding-left: 20px;
-}
-</style>
 
 <?php 
 include 'view/layout/footer.php'; 

@@ -1,0 +1,345 @@
+/* Styles der statischen Infoseiten (vorher als <style> direkt in den Views) */
+
+/* ===== aboutView ===== */
+.ueberuns-page {
+  max-width: 800px;                         /* Breite begrenzen */
+  margin: 60px auto;                        /* zentrierte Positionierung */
+  padding: 20px;
+  font-family: 'Montserrat', sans-serif;   /* einheitliche Schrift */
+  color: var(--text-color);                /* Farbvariable */
+}
+
+.ueberuns-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent-color);              /* Akzentfarbe für Hauptüberschrift */
+}
+
+.ueberuns-container h2 {
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.ueberuns-container p,
+.ueberuns-container ul {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+/* Liste im Stärken-Abschnitt */
+.ueberuns-container ul {
+  padding-left: 20px;
+  list-style: none;                        /* Entferne Standard-Aufzählung */
+}
+
+/* Häkchen-Icon vor jedem Listenpunkt */
+.ueberuns-container ul li::before {
+  content: "✔ ";
+  color: var(--accent-color);              /* Häkchen in Akzentfarbe */
+  margin-right: 5px;
+}
+
+/* Formatierung für Einleitungstext */
+.ueberuns-container .intro {
+  margin-bottom: 30px;
+  font-style: italic;
+  color: var(--text-muted, #777);          /* Optionaler Fallback */
+}
+
+/* ===== agbView ===== */
+.agb-page {
+  max-width: 800px;                    /* Begrenzte Breite für bessere Lesbarkeit */
+  margin: 60px auto;                   /* Zentriert auf der Seite */
+  padding: 20px;
+  font-family: 'Montserrat', sans-serif;
+  color: var(--text-color);           /* Verwendung von CSS-Variablen */
+}
+
+.agb-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent-color);         /* Überschrift in Akzentfarbe */
+}
+
+.agb-container h2 {
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.agb-container p,
+.agb-container ul {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+.agb-container ul {
+  padding-left: 20px;
+}
+
+/* ===== datenschutzView ===== */
+.datenschutz-page {
+  max-width: 800px;                       /* maximale Breite */
+  margin: 60px auto;                      /* zentrierte Position */
+  padding: 20px;
+  font-family: 'Montserrat', sans-serif; /* einheitliche Schriftart */
+  color: var(--text-color);              /* dynamische Textfarbe */
+}
+
+.datenschutz-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent-color);            /* Akzentfarbe für Titel */
+}
+
+.datenschutz-container h2 {
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.datenschutz-container p,
+.datenschutz-container ul {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+.datenschutz-container ul {
+  padding-left: 20px;                    /* Einzug für Liste */
+}
+
+/* ===== faqView ===== */
+    .faq-page {
+        max-width: 800px;
+        margin: 60px auto;
+        padding: 20px;
+        font-family: 'Montserrat', sans-serif;
+        color: var(--text-color);
+    }
+
+    .faq-container h1 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+        color: var(--accent-color);
+        text-align: center;
+    }
+
+    .faq-item {
+        margin-bottom: 20px;
+        border-bottom: 1px solid #ccc;
+        padding: 10px 0;
+    }
+
+    .faq-question {
+        width: 100%;
+        background: none;
+        border: none;
+        text-align: left;
+        font-size: 1.1rem;
+        font-weight: bold;
+        padding: 15px 0;
+        cursor: pointer;
+        color: var(--text-color);
+    }
+
+    .faq-answer {
+        display: none; /* standardmäßig versteckt */
+        padding-bottom: 15px;
+        color: var(--text-color);
+    }
+
+    .faq-answer p {
+        margin: 0;
+        line-height: 1.6;
+        text-align: left;
+        word-break: break-word;
+    }
+
+    .faq-answer a {
+        color: var(--accent-color);
+        word-break: break-word;
+    }
+
+    .faq-item.active .faq-answer {
+        display: block; /* sichtbar, wenn aktiv */
+    }
+
+/* ===== impressumView ===== */
+.impressum-page {
+  max-width: 800px;                      /* maximale Breite */
+  margin: 60px auto;                     /* zentriert mit Abstand */
+  padding: 20px;
+  font-family: 'Montserrat', sans-serif;
+  color: var(--text-color);              /* dynamisch per CSS-Variable */
+}
+
+.impressum-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent-color);            /* Hervorhebung */
+}
+
+.impressum-container h2 {
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.impressum-container p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+/* Einführungstext im Impressum */
+.impressum-container .intro {
+  margin-bottom: 30px;
+  font-style: italic;
+  color: var(--text-muted, #777);        /* Optionaler Fallback-Farbton */
+}
+
+/* ===== newsletterView ===== */
+/* Hauptbereich: max. Breite, zentriert, abgerundete Box mit Schatten */
+.newsletter-page {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 20px;
+  font-family: 'Montserrat', sans-serif;
+  color: var(--text-color);
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Überschrift-Styling */
+.newsletter-container h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--accent-color);
+}
+
+/* Formularlayout: vertikal gestapelt mit Abstand */
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Eingabefelder für Name und E-Mail */
+.newsletter-form input[type="text"],
+.newsletter-form input[type="email"] {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+}
+
+/* Absende-Button */
+.newsletter-button {
+  background-color: var(--accent-color);
+  color: #000;
+  padding: 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover-Effekt für den Button */
+.newsletter-button:hover {
+  background-color: #e6c200;
+}
+
+/* Styling für Checkbox mit Label */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+/* Klein gedruckter Hinweistext */
+.disclaimer {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* ===== rückgabeView ===== */
+.rueckgabe-page {
+  max-width: 800px;                  /* Maximale Breite */
+  margin: 60px auto;                 /* Zentrierung mit Abstand */
+  padding: 20px;
+  font-family: 'Montserrat', sans-serif;
+  color: var(--text-color);         /* Textfarbe aus CSS-Variable */
+}
+
+.rueckgabe-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent-color);       /* Akzentfarbe aus CSS-Variable */
+}
+
+.rueckgabe-container h2 {
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.rueckgabe-container p,
+.rueckgabe-container ul {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+.rueckgabe-container ul {
+  padding-left: 20px;               /* Einzug für Listenpunkte */
+}
+
+/* ===== versandView ===== */
+/* Max. Breite, zentrierter Bereich mit Padding */
+.versand-page {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 20px;
+  font-family: 'Montserrat', sans-serif;
+  color: var(--text-color); /* verwendet CSS-Variable */
+}
+
+/* Gestaltung der Hauptüberschrift */
+.versand-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent-color); /* verwendet CSS-Variable */
+}
+
+/* Gestaltung der Zwischenüberschriften */
+.versand-container h2 {
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+/* Fließtext und Listentext */
+.versand-container p,
+.versand-container ul {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+/* Einzug für Aufzählungen */
+.versand-container ul {
+  padding-left: 20px;
+}

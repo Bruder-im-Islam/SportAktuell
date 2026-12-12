@@ -78,39 +78,6 @@ include 'view/layout/header.php';
   </div>
 </section>
 
-<!-- Eingebettetes CSS für die AGB-Seite -->
-<style>
-.agb-page {
-  max-width: 800px;                    /* Begrenzte Breite für bessere Lesbarkeit */
-  margin: 60px auto;                   /* Zentriert auf der Seite */
-  padding: 20px;
-  font-family: 'Montserrat', sans-serif;
-  color: var(--text-color);           /* Verwendung von CSS-Variablen */
-}
-
-.agb-container h1 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-  color: var(--accent-color);         /* Überschrift in Akzentfarbe */
-}
-
-.agb-container h2 {
-  font-size: 1.3rem;
-  margin-top: 30px;
-  margin-bottom: 10px;
-}
-
-.agb-container p,
-.agb-container ul {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: var(--text-color);
-}
-
-.agb-container ul {
-  padding-left: 20px;
-}
-</style>
 
 <?php 
 include 'view/layout/footer.php'; 

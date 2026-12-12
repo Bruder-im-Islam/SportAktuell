@@ -154,7 +154,7 @@ switch ($action) {
 
     case 'clear':
         // Warenkorb komplett leeren
-        session_start();
+        if (session_status() === PHP_SESSION_NONE) session_start();
         $userId = $_SESSION['user_id'] ?? null;
         if ($userId) {
             clearCart($userId);
@@ -165,7 +165,7 @@ switch ($action) {
 
     case 'json':
         // Warenkorb als JSON ausgeben
-        session_start();
+        if (session_status() === PHP_SESSION_NONE) session_start();
         $userId = $_SESSION['user_id'] ?? null;
         if (!$userId) {
             echo json_encode([]);

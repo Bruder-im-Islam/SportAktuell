@@ -468,14 +468,14 @@ VALUES (
         'Das neue Inter Mailand Heimtrikot 2024/25 von Nike. Blau-schwarze Streifen, modernes Design für echte Nerazzurri-Fans.',
         99.99,
         '99.99 € inkl. Mwst.',
-        'img/inter.jpg',
+        'img/inter.png',
         'Nike',
         'Blau-Schwarz',
         'Herren',
         'Sportbekleidung',
         'Trikots',
         '[\"XS\",\"S\",\"M\",\"L\",\"XL\",\"2XL\"]',
-        '[\"img\\/inter.jpg\"]'
+        '[\"img\\/inter.png\"]'
     ),
     (
         14,
@@ -543,14 +543,14 @@ VALUES (
         'Adidas Predator Fußballschuhe für Kunstrasenplätze. Perfekter Grip und Ballkontrolle.',
         129.99,
         '129.99 € inkl. Mwst.',
-        'img/predatorAG.jpg',
+        'img/predatorElite.jpg',
         'Adidas',
         'Schwarz-Rot',
         'Unisex',
         'Fußballschuhe',
         'Kunstrasen',
         '[39,40,41,42,43,44,45]',
-        '[\"img\\/predatorAG.jpg\"]'
+        '[\"img\\/predatorElite.jpg\"]'
     ),
     (
         19,
@@ -603,14 +603,14 @@ VALUES (
         'Offizieller Adidas Trainingsball Al Rihla, FIFA Quality Pro zertifiziert.',
         39.99,
         '39.99 € inkl. Mwst.',
-        'img/fussballAlRihla.jpg',
+        'img/fussballEM.jpg',
         'Adidas',
         'Weiß-Bunt',
         'Unisex',
         'Zubehör',
         'Fußbälle',
         '[\"5\"]',
-        '[\"img\\/fussballAlRihla.jpg\"]'
+        '[\"img\\/fussballEM.jpg\"]'
     ),
     (
         23,
@@ -633,14 +633,14 @@ VALUES (
         'Nike Trainingsjacke in Schwarz im Sale – sportlich, bequem und reduziert.',
         49.99,
         '49.99 € inkl. Mwst.',
-        'img/trainingsjackeSale.jpg',
+        'img/trainingsjackeSchwarz.jpg',
         'Nike',
         'Schwarz',
         'Herren',
         'Sale %',
         'Sportbekleidung',
         '[\"S\",\"M\",\"L\",\"XL\"]',
-        '[\"img\\/trainingsjackeSale.jpg\"]'
+        '[\"img\\/trainingsjackeSchwarz.jpg\"]'
     ),
     (
         25,
@@ -648,14 +648,14 @@ VALUES (
         'Adidas Predator Fußballschuhe im Sale – Top-Performance zum Sonderpreis.',
         99.99,
         '99.99 € inkl. Mwst.',
-        'img/predatorSale.jpg',
+        'img/predatorElite1.jpg',
         'Adidas',
         'Schwarz-Rot',
         'Unisex',
         'Sale %',
         'Fußballschuhe',
         '[40,41,42,43,44]',
-        '[\"img\\/predatorSale.jpg\"]'
+        '[\"img\\/predatorElite1.jpg\"]'
     ),
     (
         26,
@@ -663,14 +663,14 @@ VALUES (
         'Puma Sporttasche im Sale – praktisch und günstig.',
         19.99,
         '19.99 € inkl. Mwst.',
-        'img/sporttascheSale.jpg',
+        'img/sporttaschePuma.jpg',
         'Puma',
         'Blau',
         'Unisex',
         'Sale %',
         'Zubehör',
         '[\"One Size\"]',
-        '[\"img\\/sporttascheSale.jpg\"]'
+        '[\"img\\/sporttaschePuma.jpg\"]'
     );
 
 -- --------------------------------------------------------

@@ -35,7 +35,7 @@ function getFirstImage($produkt)
         }
     }
     // Fallback: Nutze andere Felder oder Placeholder
-    return $produkt['imageMain'] ?? ($produkt['image_main'] ?? 'img/placeholder.jpg');
+    return $produkt['imageMain'] ?? ($produkt['image_main'] ?? 'img/placeholder.svg');
 }
 
 // Sortiere Produkte nach Preiswert absteigend (Top-Produkte)

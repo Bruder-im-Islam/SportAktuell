@@ -47,7 +47,7 @@ switch ($action) {
 
     case 'logout':
         // Beendet die aktuelle Sitzung
-        session_start();
+        if (session_status() === PHP_SESSION_NONE) session_start();
         session_destroy();
         header("Location: index.php?page=auth&action=login&logout=1");
         exit;
@@ -68,7 +68,7 @@ switch ($action) {
             }
 
             if ($user) {
-                session_start();
+                if (session_status() === PHP_SESSION_NONE) session_start();
                 $_SESSION['user_id'] = $user['id'];
                 $_SESSION['username'] = $user['username'];
                 $_SESSION['is_admin'] = $user['is_admin'];

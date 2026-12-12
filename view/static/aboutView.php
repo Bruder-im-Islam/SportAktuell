@@ -51,55 +51,6 @@ include __DIR__ . '/../layout/header.php';
   </div>
 </section>
 
-<!-- Eingebettetes CSS für die „Über uns“-Seite -->
-<style>
-.ueberuns-page {
-  max-width: 800px;                         /* Breite begrenzen */
-  margin: 60px auto;                        /* zentrierte Positionierung */
-  padding: 20px;
-  font-family: 'Montserrat', sans-serif;   /* einheitliche Schrift */
-  color: var(--text-color);                /* Farbvariable */
-}
-
-.ueberuns-container h1 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-  color: var(--accent-color);              /* Akzentfarbe für Hauptüberschrift */
-}
-
-.ueberuns-container h2 {
-  font-size: 1.3rem;
-  margin-top: 30px;
-  margin-bottom: 10px;
-}
-
-.ueberuns-container p,
-.ueberuns-container ul {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: var(--text-color);
-}
-
-/* Liste im Stärken-Abschnitt */
-.ueberuns-container ul {
-  padding-left: 20px;
-  list-style: none;                        /* Entferne Standard-Aufzählung */
-}
-
-/* Häkchen-Icon vor jedem Listenpunkt */
-.ueberuns-container ul li::before {
-  content: "✔ ";
-  color: var(--accent-color);              /* Häkchen in Akzentfarbe */
-  margin-right: 5px;
-}
-
-/* Formatierung für Einleitungstext */
-.ueberuns-container .intro {
-  margin-bottom: 30px;
-  font-style: italic;
-  color: var(--text-muted, #777);          /* Optionaler Fallback */
-}
-</style>
 
 <?php 
 // Binde den Seiten-Footer ein (z. B. Scripts, schließende Tags etc.)

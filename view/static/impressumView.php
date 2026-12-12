@@ -76,41 +76,6 @@ include __DIR__ . '/../layout/header.php';
   </div>
 </section>
 
-<!-- Eingebettetes CSS zur Gestaltung des Impressums -->
-<style>
-.impressum-page {
-  max-width: 800px;                      /* maximale Breite */
-  margin: 60px auto;                     /* zentriert mit Abstand */
-  padding: 20px;
-  font-family: 'Montserrat', sans-serif;
-  color: var(--text-color);              /* dynamisch per CSS-Variable */
-}
-
-.impressum-container h1 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-  color: var(--accent-color);            /* Hervorhebung */
-}
-
-.impressum-container h2 {
-  font-size: 1.3rem;
-  margin-top: 30px;
-  margin-bottom: 10px;
-}
-
-.impressum-container p {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: var(--text-color);
-}
-
-/* Einführungstext im Impressum */
-.impressum-container .intro {
-  margin-bottom: 30px;
-  font-style: italic;
-  color: var(--text-muted, #777);        /* Optionaler Fallback-Farbton */
-}
-</style>
 
 <?php 
 include __DIR__ . '/../layout/footer.php'; 

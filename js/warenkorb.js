@@ -552,21 +552,3 @@ function clearList() {
     });
   }
 }
-
-// 💳 Einfacher Checkout-Prototyp der prüft, ob der Nutzer eingeloggt ist
-function checkout() {
-  fetch("check_login.php")
-    .then((res) => res.json())
-    .then((data) => {
-      if (data.loggedIn) {
-        alert("✅ Danke für deinen Einkauf! (Checkout in Entwicklung)");
-        // Hier könntest du z. B. save_order.php aufrufen
-      } else {
-        // 🔁 Weiterleitung zur Loginseite mit Rücksprung
-        window.location.href = "login.php?redirect=warenkorb.php";
-      }
-    })
-    .catch((err) => {
-      console.error("Fehler beim Checkout:", err);
-    });
-}

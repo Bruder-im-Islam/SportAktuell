@@ -1,28 +1,4 @@
 <!-- Laith -->
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/layout.css">
-<link rel="stylesheet" href="css/typography.css">
-<link rel="stylesheet" href="css/components.css">
-<link rel="stylesheet" href="css/form.css">
-<link rel="stylesheet" href="css/product.css">
-<link rel="stylesheet" href="css/modal.css">
-<link rel="stylesheet" href="css/themes.css">
-<link rel="stylesheet" href="css/responsive.css">
-<link rel="stylesheet" href="css/components.css">
-<link rel="stylesheet" href="css/cookie.css">
-<link rel="stylesheet" href="css/core.css">
-<link rel="stylesheet" href="css/footer.css">
-<link rel="stylesheet" href="css/form.css">
-<link rel="stylesheet" href="css/header.css">
-<link rel="stylesheet" href="css/layout.css">
-<link rel="stylesheet" href="css/mobile_nav.css">
-<link rel="stylesheet" href="css/modal.css">
-<link rel="stylesheet" href="css/product.css">
-<link rel="stylesheet" href="css/responsive.css">
-<link rel="stylesheet" href="css/themes.css">
-<link rel="stylesheet" href="css/typography.css">
-<link rel="stylesheet" href="css/variables.css">
-
 <footer>
   <div class="footer-container">
     <!-- Information Section -->
@@ -40,7 +16,7 @@
       <h3>Kundendienst</h3>
       <ul>
         <li><a href="index.php?page=static&action=faq">FAQ</a></li>
-        <li><a href="index.php?page=static&action=versand&lieferung">Versand & Lieferung</a></li>
+        <li><a href="index.php?page=static&action=versand">Versand & Lieferung</a></li>
         <li><a href="index.php?page=static&action=rückgabe">Rückgabe</a></li>
       </ul>
     </div>

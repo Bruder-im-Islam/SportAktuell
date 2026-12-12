@@ -43,7 +43,7 @@ function toggleWatchlist(iid, btn = null, info = {}) {
         loadWatchlist();
 
         const name = btn?.dataset.name || info.name || "Produkt";
-        const image = btn?.dataset.image || info.image || "img/placeholder.jpg";
+        const image = btn?.dataset.image || info.image || "img/placeholder.svg";
         const price = parseFloat(btn?.dataset.price || info.price) || 0;
 
         if (data.in_watchlist) {

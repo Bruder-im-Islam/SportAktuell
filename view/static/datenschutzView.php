@@ -76,38 +76,5 @@ include __DIR__ . '/../layout/header.php';
   </div>
 </section>
 
-<!-- Eingebettetes CSS für die Datenschutzerklärungsseite -->
-<style>
-.datenschutz-page {
-  max-width: 800px;                       /* maximale Breite */
-  margin: 60px auto;                      /* zentrierte Position */
-  padding: 20px;
-  font-family: 'Montserrat', sans-serif; /* einheitliche Schriftart */
-  color: var(--text-color);              /* dynamische Textfarbe */
-}
-
-.datenschutz-container h1 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-  color: var(--accent-color);            /* Akzentfarbe für Titel */
-}
-
-.datenschutz-container h2 {
-  font-size: 1.3rem;
-  margin-top: 30px;
-  margin-bottom: 10px;
-}
-
-.datenschutz-container p,
-.datenschutz-container ul {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: var(--text-color);
-}
-
-.datenschutz-container ul {
-  padding-left: 20px;                    /* Einzug für Liste */
-}
-</style>
 
 <?php include __DIR__ . '/../layout/footer.php'; ?>

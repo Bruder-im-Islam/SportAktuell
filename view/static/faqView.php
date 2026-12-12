@@ -60,63 +60,6 @@ include 'view/layout/header.php';
     </div> <!-- Ende .faq-container -->
 </section>
 
-<!-- Eingebettetes CSS für FAQ-Seite -->
-<style>
-    .faq-page {
-        max-width: 800px;
-        margin: 60px auto;
-        padding: 20px;
-        font-family: 'Montserrat', sans-serif;
-        color: var(--text-color);
-    }
-
-    .faq-container h1 {
-        font-size: 2rem;
-        margin-bottom: 30px;
-        color: var(--accent-color);
-        text-align: center;
-    }
-
-    .faq-item {
-        margin-bottom: 20px;
-        border-bottom: 1px solid #ccc;
-        padding: 10px 0;
-    }
-
-    .faq-question {
-        width: 100%;
-        background: none;
-        border: none;
-        text-align: left;
-        font-size: 1.1rem;
-        font-weight: bold;
-        padding: 15px 0;
-        cursor: pointer;
-        color: var(--text-color);
-    }
-
-    .faq-answer {
-        display: none; /* standardmäßig versteckt */
-        padding-bottom: 15px;
-        color: var(--text-color);
-    }
-
-    .faq-answer p {
-        margin: 0;
-        line-height: 1.6;
-        text-align: left;
-        word-break: break-word;
-    }
-
-    .faq-answer a {
-        color: var(--accent-color);
-        word-break: break-word;
-    }
-
-    .faq-item.active .faq-answer {
-        display: block; /* sichtbar, wenn aktiv */
-    }
-</style>
 
 <!-- JavaScript: Klappt bei Klick die jeweilige Antwort auf oder zu -->
 <script>

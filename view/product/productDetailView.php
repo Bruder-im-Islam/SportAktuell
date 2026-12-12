@@ -47,7 +47,7 @@ include __DIR__ . '/../layout/header.php';
     $discount = (int)($product['discount'] ?? 0); // Rabatt in Prozent
     $salePrice = $discount > 0 ? $price * (1 - $discount / 100) : $price; // Endpreis nach Rabatt
     // Bildpfade ermitteln
-    $imageMain = $product['image_main'] ?? ($product['imagepath'] ?? 'img/placeholder.jpg');
+    $imageMain = $product['image_main'] ?? ($product['imagepath'] ?? 'img/placeholder.svg');
     $images = $product['images'] ?? [$imageMain];
     $backImage = $images[1] ?? $imageMain;
     $description = $product['description'] ?? 'Keine Beschreibung verfügbar';

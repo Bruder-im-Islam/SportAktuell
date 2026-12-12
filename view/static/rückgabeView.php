@@ -60,39 +60,6 @@ include 'view/layout/header.php';
   </div>
 </section>
 
-<!-- Eingebettetes CSS zur Gestaltung der Rückgabe-Seite -->
-<style>
-.rueckgabe-page {
-  max-width: 800px;                  /* Maximale Breite */
-  margin: 60px auto;                 /* Zentrierung mit Abstand */
-  padding: 20px;
-  font-family: 'Montserrat', sans-serif;
-  color: var(--text-color);         /* Textfarbe aus CSS-Variable */
-}
-
-.rueckgabe-container h1 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-  color: var(--accent-color);       /* Akzentfarbe aus CSS-Variable */
-}
-
-.rueckgabe-container h2 {
-  font-size: 1.3rem;
-  margin-top: 30px;
-  margin-bottom: 10px;
-}
-
-.rueckgabe-container p,
-.rueckgabe-container ul {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: var(--text-color);
-}
-
-.rueckgabe-container ul {
-  padding-left: 20px;               /* Einzug für Listenpunkte */
-}
-</style>
 
 <?php 
 include 'view/layout/footer.php'; 
