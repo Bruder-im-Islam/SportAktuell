@@ -1,25 +1,41 @@
-Webtech SportX
+# SportX
 
-SportX ist ein webbasiertes E-Commerce-Projekt für den Verkauf von Sportartikeln. Die Anwendung wurde im Rahmen eines Webtechnologie-Kurses entwickelt und beinhaltet grundlegende Funktionen eines Onlineshops: Produktsuche, Warenkorb, Benutzerverwaltung und Adminbereich.
- Funktionen
+Webshop für Sportartikel (Schwerpunkt Fußball) in PHP mit MariaDB. Entstanden in einem Webtechnologie-Kurs, seitdem weiterentwickelt.
 
-Benutzerregistrierung und Login
-Produktübersicht und Detailansicht
-Warenkorb hinzufügen, entfernen, bearbeiten
-Bestellabwicklung
-Admin-Dashboard zur Verwaltung von Nutzern und Bestellungen
-Dynamische Views mit Layout-Switch und Darkmode
-Clientseitige Formularvalidierung (JS)
+## Funktionen
 
-Projektstruktur
-```plaintext
-/controller/         # PHP-Controller für Logik und Routing
-/model/              # Datenmodelle und DB-Anbindung
-/view/               # HTML/PHP-Views für verschiedene Seiten
-/css/                # Eigene Stylesheets
-/js/                 # Clientseitige Logik (Validation, UI)
-/data/               # Produktdaten im JSON-Format
-/images/             # Produktbilder
-/uploads/            # Hochgeladene Dateien
-index.php            # Frontcontroller mit Routing über GET-Parameter
-README.md            # Diese Datei
+- Registrierung und Login
+- Produktübersicht, Suche und Detailansicht
+- Warenkorb und Bestellabwicklung
+- Merkliste und Bewertungen
+- Admin-Bereich für Nutzer und Bestellungen
+- Dark Mode, Formularprüfung im Browser
+
+## Lokal starten
+
+Voraussetzung: Docker Desktop läuft.
+
+```bash
+docker compose up -d --build
+```
+
+Dann <http://127.0.0.1:8081/> öffnen. Der Code wird ins Image kopiert, nach Änderungen also neu bauen. Beim ersten Start wird die Datenbank aus `sportx (1).sql` gefüllt.
+
+Stoppen: `docker compose down`
+
+## Aufbau
+
+| Pfad | Inhalt |
+|---|---|
+| `index.php` | Einstieg, verteilt Anfragen über GET-Parameter |
+| `controller/` | Ablauf je Bereich (Login, Produkte, Warenkorb, Bestellung, Admin …) |
+| `model/` | Datenbankzugriff, Verbindung in `db.php` |
+| `view/` | Seiten und Layout |
+| `css/`, `js/`, `img/` | Gestaltung, Skripte, Bilder |
+| `data/` | Produktdaten als JSON |
+| `scripts/` | Hilfsskripte (Produktimport, Bilder erzeugen) |
+| `DESIGN.md` | Gestaltungsregeln |
+
+## Branches
+
+Auf `main` wird nicht direkt gearbeitet. Die laufende Überarbeitung liegt auf `ueberarbeitung`.
